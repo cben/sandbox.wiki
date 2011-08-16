@@ -1,6 +1,4 @@
-# Title
-
-# Subtitle
+# Math Demo
 
 - The Pythagorean theorem about a triangle with sides \(a\), \(b\), \(c\) is
   \[a^2 + b^2 = c^2\].
